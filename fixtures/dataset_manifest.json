@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "dataset_status": "PARTIAL_REAL_FIXTURE",
+  "files": [
+    {
+      "path": "fixtures/OTDR_Main_Feeder_SEG02_Completed.xlsx",
+      "size_bytes": 1615100,
+      "sha256": "b6e38e234d3befd591aceddf611912e67a86f5faca8b90f47f3badf86a657ac9",
+      "role": "completed_workbook_reference",
+      "limitations": "Workbook is a completed reference/audit artifact; it is not a native SOR source archive or blank injection template."
+    }
+  ],
+  "missing_required_fixtures": [
+    "OTDR_SOR_SEG02_FROM_EXCEL.zip (288 SOR files)",
+    "Event_table_1310 seg 02.xlsx",
+    "Event_table_1550 seg 02.xlsx",
+    "OTDR_Summary_1310_1550_Kosong.xlsx (blank template)"
+  ],
+  "warning": "Do not claim end-to-end SOR parsing or workbook injection validated until missing source fixtures and blank template are supplied."
+}
